@@ -1,0 +1,2 @@
+Welcome to the albatami wiki!
+we need your money, your charity to help small entrepreneurs to run their businesses. Therefore, as a distributor, I would like to ask for your attitude in giving to people under us. If you want to help, please email me at umrmhmd28@gmail.com
